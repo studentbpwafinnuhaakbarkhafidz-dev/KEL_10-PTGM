@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Web Multimedia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Aplikasi Web Multimedia</h1>
+        <p>Pemutar Gambar, Suara, dan Video Sederhana</p>
+
+        <!-- Bagian Gambar -->
+        <section class="card">
+            <h2>1. Tampilan Gambar</h2>
+            <img id="displayImage" src="c:\Users\user\Downloads\12.jpg" alt="Contoh Gambar" class="media-box">
+            <button onclick="gantiGambar()">Ganti Gambar</button>
+        </section>
+
+        <!-- Bagian Suara / Audio -->
+        <section class="card">
+            <h2>2. Pemutar Suara (Audio)</h2>
+            <audio id="c:\Users\user\Downloads\SnapTik.Net_7598047490587331861.mp3" controls>
+                <source src="c:\Users\user\Downloads\SnapTik.Net_7598047490587331861.mp3" type="audio/mpeg">
+            </audio>
+        </section>
+
+        <!-- Bagian Video -->
+        <section class="card">
+            <h2>3. Pemutar Video</h2>
+            <video id="c:\Users\user\Downloads\SnapTik.Net_7598047490587331861_hd.mp4" controls width="100%">
+                <source src="c:\Users\user\Downloads\SnapTik.Net_7598047490587331861_hd.mp4" type="video/mp4">
+            </video>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
